@@ -1,4 +1,4 @@
-git init<script lang="ts">
+<script lang="ts">
 	let {
 		waveformData,
 		spectrumData
